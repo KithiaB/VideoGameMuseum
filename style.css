@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+:root { --ink:#f8f7ff; --panel:rgba(12,18,38,.82); --accent:#f6c66b; --line:rgba(255,255,255,.22); }
+body { margin:0; min-height:100vh; color:var(--ink); font-family:Arial,Helvetica,sans-serif; line-height:1.6; background:linear-gradient(rgba(5,10,30,.45),rgba(5,10,30,.70)),url("storm-background.webp") center center / cover fixed no-repeat; }
+header { text-align:center; padding:34px 18px 24px; background:rgba(8,13,34,.68); border-bottom:1px solid var(--line); }
+header h1 { margin:0; color:#fff; font-size:clamp(2rem,5vw,3.2rem); text-shadow:0 3px 15px #000; }
+header p { margin:8px 0 0; color:#f8d99b; }
+nav { display:flex; justify-content:center; flex-wrap:wrap; gap:8px; padding:13px; background:rgba(8,13,34,.9); }
+nav a { color:#fff; text-decoration:none; font-weight:bold; padding:9px 17px; border-radius:7px; }
+nav a:hover, nav a:focus { color:#17152a; background:var(--accent); }
+main { width:min(1050px,92%); margin:32px auto; }
+.panel { padding:clamp(22px,4vw,38px); background:var(--panel); border:1px solid var(--line); border-radius:16px; box-shadow:0 12px 32px rgba(0,0,0,.28); backdrop-filter:blur(5px); }
+h2,h3 { color:#ffdc98; line-height:1.25; }
+h2 { margin-top:0; font-size:clamp(1.55rem,3vw,2.1rem); }
+.intro { display:grid; grid-template-columns:1.1fr .9fr; gap:26px; align-items:center; }
+.intro p { color:#f0edf7; }
+.hero-art { width:100%; display:block; border-radius:12px; border:1px solid var(--line); }
+.game-cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:22px; }
+.game-card { overflow:hidden; background:rgba(10,15,34,.88); border:1px solid var(--line); border-radius:13px; }
+.game-card img { display:block; width:100%; aspect-ratio: 16/9; object-fit:cover; }
+.game-card div { padding:16px; }
+.game-card h3 { margin:0 0 7px; }
+.game-card p { margin:0 0 12px; color:#e8e5f1; }
+.game-card a,.back-link { color:#ffda91; font-weight:bold; text-decoration:none; }
+.game-card a:hover,.back-link:hover { text-decoration:underline; }
+.game-detail { display:grid; grid-template-columns:.95fr 1.05fr; gap:28px; align-items:start; }
+.game-detail img { width:100%; border-radius:12px; border:1px solid var(--line); }
+ul { padding-left:22px; }
+li { margin:7px 0; }
+.back-link { display:inline-block; margin-top:24px; padding:10px 15px; border:1px solid var(--accent); border-radius:7px; }
+footer { padding:18px; text-align:center; color:#f6e6c5; background:rgba(7,11,27,.9); border-top:1px solid var(--line); }
+@media(max-width:760px) { .intro,.game-detail,.game-cards { grid-template-columns:1fr; } .game-card img { aspect-ratio:16/8; } }
